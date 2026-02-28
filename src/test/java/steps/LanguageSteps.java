@@ -139,6 +139,6 @@ public class LanguageSteps {
 
     @E("fecho o navegador")
     public void fechaNavegador() {
-        // driver.quit() agora é feito automaticamente no @After
+        // driver.quit() agora realizado automaticamente no @After
     }
 }
